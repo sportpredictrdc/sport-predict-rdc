@@ -1,0 +1,12 @@
+{
+  "name": "sport-predict-rdc",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Application de pronostics et analyses football SPORT PREDICT RDC",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.49.1"
+  }
+}
