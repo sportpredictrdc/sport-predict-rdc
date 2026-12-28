@@ -1,15 +1,10 @@
-const express = require("express");
+module.exports = (req, res) => {
+  res.statusCode = 200;
+  res.setHeader("Content-Type", "application/json");
 
-const app = express();
-
-app.use(express.json());
-
-app.get("/", (req, res) => {
-  res.json({
+  res.end(JSON.stringify({
     app: "SPORT PREDICT RDC",
     message: "Le serveur fonctionne !",
     status: "OK"
-  });
-});
-
-module.exports = app;
+  }));
+};
